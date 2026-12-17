@@ -43,12 +43,12 @@ window.SITE = {
       text: "How do herbivorous insects overcome host-plant defenses? We use functional genomics and molecular biology to study the mechanisms that insects use for avoiding or manipulating plant immune responses.",
       tags: ["Functional genomics", "Transcriptomics", "Physiology"]
     },
-    {
+    /*{
       id: "resistance", color: "t", glyph: "T",
       title: "Insecticide resistance",
       text: "We map the detoxification genes and target-site mutations that let pests and disease vectors survive control chemicals, and build diagnostics to track them in the field.",
       tags: ["Detox enzymes", "Target-site mutations", "Surveillance"]
-    },
+    */},
     {
       id: "symbiosis", color: "g", glyph: "G",
       title: "Symbionts and microbiomes",
@@ -205,16 +205,16 @@ window.SITE = {
 
   tools: [
     {
-      name: "hexscan", theme: "adaptation", lang: "Python",
-      text: "Fast genome-wide selection scans for pooled and individual sequencing data.",
-      install: "pip install hexscan",
-      links: [{ label: "GitHub", url: "https://github.com/" }, { label: "Docs", url: "#" }]
+      name: "DTAP", theme: "adaptation", lang: "Python",
+      text: "De novo Transcriptome Assembly Pipeline.",
+      install: "",
+      links: [{ label: "GitHub", url: "https://github.com/lnavarroe/denovo-transcriptome-assembly-pipeline" }]
     },
     {
-      name: "ResistMap", theme: "resistance", lang: "R / Shiny",
-      text: "Interactive map of resistance allele frequencies from published and new field data.",
+      name: "RNAi/qPCR Validator", theme: "resistance", lang: "R / Shiny",
+      text: "Shiny app for RT-qPCR validation of RNAi knockdowns (Livak & Pfaffl).",
       install: "",
-      links: [{ label: "Open app", url: "#" }, { label: "GitHub", url: "https://github.com/" }]
+      links: [{ label: "On-line app", url: "https://lnavarro.shinyapps.io/RNAi-qPCR-Validator/" }, { label: "GitHub", url: "https://github.com/lnavarroe/rnai-qpcr-validator" }]
     },
     {
       name: "symbiotrim", theme: "symbiosis", lang: "Nextflow",
