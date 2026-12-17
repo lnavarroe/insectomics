@@ -224,7 +224,7 @@ window.SITE = {
     },
     {
       name: "CBB NCBI Genome Browser", theme: "pollinators", lang: "NCBI database",
-      text: "Browse genes within the most updated <i>Hypothenemus hampei</i>'s genome assembly at NCBI .",
+      text: "Browse genes within the most updated Hypothenemus hampei's genome assembly at NCBI .",
       install: "",
       links: [{ label: "CBB Genome Viewer", url: "https://www.ncbi.nlm.nih.gov/gdv/browser/genome/?id=GCA_041296355.1" }]
     }
