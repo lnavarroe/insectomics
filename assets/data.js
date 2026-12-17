@@ -217,16 +217,16 @@ window.SITE = {
       links: [{ label: "On-line app", url: "https://lnavarro.shinyapps.io/RNAi-qPCR-Validator/" }, { label: "GitHub", url: "https://github.com/lnavarroe/rnai-qpcr-validator" }]
     },
     {
-      name: "symbiotrim", theme: "symbiosis", lang: "Nextflow",
-      text: "Pipeline that separates host and symbiont reads and assembles symbiont genomes end to end.",
-      install: "nextflow run your-org/symbiotrim",
-      links: [{ label: "GitHub", url: "https://github.com/" }]
+      name: "P. nasuta Genome", theme: "pollinators", lang: "NCBI database",
+      text: "Browse genes within the most updated Prorops nasuta's genome assembly at NCBI .",
+      install: "",
+      links: [{ label: "Genome Viewer", url: "https://www.ncbi.nlm.nih.gov/gdv/browser/genome/?id=GCA_041296355.1" }, { label: "Genome BLAST", url: "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastSearch&PROG_DEF=blastn&BLAST_SPEC=GDH_GCF_024137725.1"}]
     },
     {
-      name: "CBB NCBI Genome", theme: "pollinators", lang: "NCBI database",
+      name: "CBB Genome", theme: "pollinators", lang: "NCBI database",
       text: "Browse genes within the most updated Hypothenemus hampei's genome assembly at NCBI .",
       install: "",
-      links: [{ label: "CBB Genome Viewer", url: "https://www.ncbi.nlm.nih.gov/gdv/browser/genome/?id=GCA_041296355.1" }, { label: "CBB Genome BLAST", url: "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastSearch&PROG_DEF=blastn&BLAST_SPEC=GDH_GCA_041296355.1"}]
+      links: [{ label: "Genome Viewer", url: "https://www.ncbi.nlm.nih.gov/genome/gdv/browser/genome/?id=GCF_024137725.1" }, { label: "Genome BLAST", url: "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastSearch&PROG_DEF=blastn&BLAST_SPEC=GDH_GCA_041296355.1"}]
     }
   ],
 
