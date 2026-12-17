@@ -223,10 +223,10 @@ window.SITE = {
       links: [{ label: "GitHub", url: "https://github.com/" }]
     },
     {
-      name: "BeeExpress", theme: "pollinators", lang: "Web database",
-      text: "Browse gene expression across honey bee tissues, castes and stress treatments.",
+      name: "CBB NCBI Genome Browser", theme: "pollinators", lang: "NCBI database",
+      text: "Browse genes within the most updated <i>Hypothenemus hampei</i>'s genome assembly at NCBI .",
       install: "",
-      links: [{ label: "Open database", url: "#" }]
+      links: [{ label: "CBB Genome Viewer", url: "https://www.ncbi.nlm.nih.gov/gdv/browser/genome/?id=GCA_041296355.1" }]
     }
   ],
 
