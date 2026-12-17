@@ -223,10 +223,10 @@ window.SITE = {
       links: [{ label: "GitHub", url: "https://github.com/" }]
     },
     {
-      name: "CBB NCBI Genome Browser", theme: "pollinators", lang: "NCBI database",
+      name: "CBB NCBI Genome", theme: "pollinators", lang: "NCBI database",
       text: "Browse genes within the most updated Hypothenemus hampei's genome assembly at NCBI .",
       install: "",
-      links: [{ label: "CBB Genome Viewer", url: "https://www.ncbi.nlm.nih.gov/gdv/browser/genome/?id=GCA_041296355.1" }]
+      links: [{ label: "CBB Genome Viewer", url: "https://www.ncbi.nlm.nih.gov/gdv/browser/genome/?id=GCA_041296355.1" }, { label: "CBB Genome BLAST", url: "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastSearch&PROG_DEF=blastn&BLAST_SPEC=GDH_GCA_041296355.1"}]
     }
   ],
 
