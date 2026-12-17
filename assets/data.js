@@ -206,7 +206,7 @@ window.SITE = {
   tools: [
     {
       name: "DTAP", theme: "adaptation", lang: "Python",
-      text: "De novo Transcriptome Assembly Pipeline.",
+      text: "De novo Transcriptome Assembly Pipeline: fastp, Trinity + rnaSPAdes, EvidentialGene, BUSCO.",
       install: "",
       links: [{ label: "GitHub", url: "https://github.com/lnavarroe/denovo-transcriptome-assembly-pipeline" }]
     },
