@@ -43,14 +43,12 @@ window.SITE = {
       text: "How do herbivorous insects overcome host-plant defenses? We use functional genomics and molecular biology to study the mechanisms that insects use for avoiding or manipulating plant immune responses.",
       tags: ["Functional genomics", "Transcriptomics", "Physiology"]
     },
-    /*
     {
       id: "resistance", color: "t", glyph: "T",
       title: "Insecticide resistance",
       text: "We map the detoxification genes and target-site mutations that let pests and disease vectors survive control chemicals, and build diagnostics to track them in the field.",
       tags: ["Detox enzymes", "Target-site mutations", "Surveillance"]
     },
-    */
     {
       id: "symbiosis", color: "g", glyph: "G",
       title: "Symbionts and microbiomes",
